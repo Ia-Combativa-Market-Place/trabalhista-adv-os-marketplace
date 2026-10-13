@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '[trabalhista-adv-os] Plugin trabalhista ativo. Rode /start-trabalhista. Caso, peticao, contestacao, calculo, recurso e jurisprudencia.'",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"[trabalhista-adv-os] Plugin trabalhista ativo. Rode /start-trabalhista. Caso, peticao, contestacao, calculo, recurso e jurisprudencia.\"}}'",
             "timeout": 5
           }
         ]
