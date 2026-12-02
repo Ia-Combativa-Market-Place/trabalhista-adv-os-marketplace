@@ -35,7 +35,7 @@ Apos a apresentacao da conta, o juizo abre prazo comum de **8 dias** para as par
 
 Conferir a conta contra a sentenca:
 - os parametros da conta correspondem ao que a sentenca determinou (nem mais, nem menos)?
-- a base de calculo, os indices, os juros e a correcao estao corretos? Conferir a metodologia: ADC 58/59 do STF e, para o periodo posterior a sua vigencia, a **Lei 14.905/2024** `[VERIFICAR]` (nova redacao dos arts. 389 e 406 do Codigo Civil — correcao por IPCA e juros pela Selic deduzido o IPCA). A norma complementa as ADC 58/59; confirmar a regra em vigor no momento da conta.
+- a base de calculo, os indices, os juros e a correcao estao corretos? Conferir a metodologia: ADC 58/59 do STF e, para o periodo posterior a sua vigencia, a **Lei 14.905/2024** (nova redacao dos arts. 389 e 406 do Codigo Civil — correcao por IPCA e juros pela Selic deduzido o IPCA), conforme o quadro da secao 5 da skill `calculos-trabalhistas` e o acordao TST, SBDI-1, E-ED-RR-713-03.2010.5.04.0029 (conferir no portal do TST antes de citar em peca). A norma complementa as ADC 58/59; confirmar a regra em vigor no momento da conta.
 - ha verba incluida que a sentenca nao reconheceu, ou excluida que reconheceu?
 - os reflexos e a contribuicao previdenciaria/IR estao calculados corretamente?
 

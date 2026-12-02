@@ -68,7 +68,7 @@ Sumulas e entendimentos frequentes — **confirmar vigencia e dados antes de cit
 - **Sumula 437 TST** — intervalo intrajornada.
 - **Sumula 443 TST** — dispensa discriminatoria (presuncao).
 - **STF Tema 1046** — limites da negociacao coletiva (negociado x legislado).
-- **STF ADC 58/59** — indices de correcao e juros (IPCA-E + Selic).
+- **STF ADC 58/59** — indices de correcao e juros (IPCA-E e Selic ate 29/08/2024; IPCA e taxa legal desde 30/08/2024; ADC 58/59 STF; Lei 14.905/2024; TST SBDI-1, E-ED-RR-713-03.2010.5.04.0029; acao ajuizada desde 30/08/2024: ver `calculos-trabalhistas`, secao 5, `[VERIFICAR]`).
 
 > O catalogo e ponto de partida — toda citacao passa pela classificacao em 3 niveis. Sumula citada de memoria sem confirmacao entra, no maximo, como Nivel 2 `[VERIFICAR]`.
 

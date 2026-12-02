@@ -1,7 +1,7 @@
 ---
 name: calculos-trabalhistas
 description: >
-  CALCULOS TRABALHISTAS — Skill Tier 2 transversal. Engine de calculo de verbas e reflexos trabalhistas: rescisorias, horas extras, adicionais, FGTS, juros e correcao monetaria (IPCA-E + Selic, Tema ADC 58/59 STF). Nunca calcula sem dado-base. Use quando menciona calculo trabalhista, liquidar valores, verbas rescisorias, valor da causa, planilha de calculo.
+  CALCULOS TRABALHISTAS — Skill Tier 2 transversal. Engine de calculo de verbas e reflexos trabalhistas: rescisorias, horas extras, adicionais, FGTS, juros e correcao monetaria (IPCA-E e Selic ate 29/08/2024; IPCA e taxa legal desde 30/08/2024 — ADC 58/59 STF e Lei 14.905/2024). Nunca calcula sem dado-base. Use quando menciona calculo trabalhista, liquidar valores, verbas rescisorias, valor da causa, planilha de calculo.
 ---
 
 # CALCULOS TRABALHISTAS
@@ -27,7 +27,7 @@ O calculo e tecnico e neutro; o **uso** dele serve ao polo.
 1. **Mapear** o periodo contratual e o marco intertemporal (Reforma 11/11/2017).
 2. **Apurar cada verba** com a base de calculo correta.
 3. **Aplicar reflexos**.
-4. **Aplicar juros e correcao** (ADC 58/59 STF).
+4. **Aplicar juros e correcao** (ADC 58/59 STF e Lei 14.905/2024 — quadro da secao 5).
 5. **Memoria detalhada** — fundamento, base, indice, total.
 
 **Sem dado-base, nao calcular (PA-20):** se faltar salario, data, jornada, sinalizar Ponto de Omissao e parar aquele calculo.
@@ -57,11 +57,23 @@ A modalidade de rescisao altera o que e devido — conferir no `CASO.md`.
 
 ## 5. JUROS E CORRECAO — ADC 58/59 STF + LEI 14.905/2024
 
-Aplicar o entendimento das ADC 58 e 59 do STF:
-- **Fase pre-judicial** (do vencimento ate o ajuizamento) — correcao pelo **IPCA-E** + juros legais (TR / juros da poupanca, conforme a modulacao).
-- **Fase judicial** (do ajuizamento em diante) — **taxa Selic** (que ja engloba correcao e juros).
+O dispositivo do acordao do TST, SBDI-1, E-ED-RR-713-03.2010.5.04.0029 (relator Min. Alexandre Agra Belmonte, unanime, julgado em 17/10/2024) fixa o quadro abaixo; o "(TR)" do art. 39, caput, e o "sem cumulacao" da Selic vem da ADC 58/59 e de acordaos de Turma, nao do dispositivo. **Conferir o acordao no portal do TST antes de citar em peca**:
 
-**Lei 14.905/2024** `[VERIFICAR]` — alterou os arts. 389 e 406 do Codigo Civil, fixando nova metodologia legal de juros e correcao monetaria para o periodo posterior a sua vigencia: correcao pelo **IPCA** e juros pela **Selic deduzido o IPCA**. A norma complementa — nao revoga — o decidido nas ADC 58/59; a aplicacao no processo do trabalho e o termo de transicao dependem da regra vigente no momento do calculo. Tratar sempre como `[VERIFICAR]`: confirmar a metodologia em vigor antes de produzir a conta.
+| Fase | Correcao monetaria | Juros |
+|------|--------------------|-------|
+| Pre-judicial (do vencimento ao ajuizamento) | IPCA-E | art. 39, caput, da Lei 8.177/91 (TR) |
+| Do ajuizamento ate 29/08/2024 | Selic | Selic (ja engloba juros e correcao, sem cumulacao) |
+| De 30/08/2024 ate a liquidacao | IPCA (CC art. 389, paragrafo unico) | taxa legal = Selic deduzido o IPCA (CC art. 406, §1o); resultado negativo = zero (§3o) |
+
+- **Marco da Selic:** o **ajuizamento** da acao, nao a citacao.
+- **Valores eventualmente pagos** (fase da Selic, item b do dispositivo): sao ressalvados; e vedada a deducao ou compensacao de diferencas pelo criterio anterior.
+- **Titulo executivo com criterio proprio:** conferir a coisa julgada antes de aplicar o quadro; a mesma Turma (bullet abaixo) entendeu assim mesmo quando o titulo fixou os 1% expressamente, entao a coisa julgada deve ser conferida caso a caso.
+- **Juros de 1% a.m. do art. 39, §1o:** nao ha, na pesquisa feita, decisao do TST posterior a Lei 14.905 que os aplique; a 3a Turma (AIRR 0011648-72.2024.5.03.0148, 01/09/2026) chama de bis in idem o cumulo deles com a Selic desde o ajuizamento. `[VERIFICAR]` antes de somar ou excluir.
+
+### Em aberto (`[VERIFICAR]`)
+
+- (a) **Acao ajuizada a partir de 30/08/2024:** o acordao nao trata da fase pre-judicial dela. Declarar a premissa adotada (IPCA-E com juros do art. 39, caput, como no dispositivo) e conferir a jurisprudencia do TRT e do TST do caso.
+- (b) **Metodo da Selic:** a 3a Turma do TST (AIRR 0100038-75.2024.5.01.0244, 01/09/2026) exige a "Selic Receita Federal" (simples) e afasta a Calculadora do Cidadao do BCB (composta); confirmar no tribunal do caso.
 
 ## 6. MEMORIA DE CALCULO
 

@@ -85,7 +85,7 @@ O plugin atende os **dois polos** da Reclamacao Trabalhista:
 1. **Jurisprudencial** — 3 niveis (validada / `[VERIFICAR]` / impossibilidade). Hierarquia STF (RG) > TST-SDI (Sumula/OJ/Precedente Normativo) > TST-Turmas > TRT da regiao > demais TRTs.
 2. **CCT / Normativo** — norma coletiva via upload por caso; fallback de busca no Mediador/MTE; nunca inventar clausula; sempre confirmar vigencia e categoria.
 3. **Prova Trabalhista** — distribuicao do onus (art. 818 CLT / 373 CPC); cartao de ponto e Sumula 338 TST; confissao; prova testemunhal e limites; pericia.
-4. **Calculos & Liquidacao** — verbas e reflexos; juros e correcao (IPCA-E + Selic, Tema ADC 58/59 STF); FGTS; honorarios. Sem dado-base, nao calcular.
+4. **Calculos & Liquidacao** — verbas e reflexos; juros e correcao (IPCA-E e Selic ate 29/08/2024; IPCA e taxa legal desde 30/08/2024; ADC 58/59 STF; Lei 14.905/2024; TST SBDI-1, E-ED-RR-713-03.2010.5.04.0029; acao ajuizada desde 30/08/2024: ver `calculos-trabalhistas`, secao 5, `[VERIFICAR]`); FGTS; honorarios. Sem dado-base, nao calcular.
 5. **Compartimentacao de Escopos** — peca != parecer != calculo != comunicacao. Um output, um escopo.
 6. **Intertemporal** — marco 11/11/2017 (Reforma); *tempus regit actum*; contrato "a cavalo" segmentado; direito adquirido preservado.
 7. **Subsidiariedade do CPC + Prazos** — CPC subsidiario (art. 769 CLT, art. 15 CPC, IN 39/2016 TST). Prazos: **8 dias uteis** (RO, RR, AIRR, Agravo de Peticao, Agravo Regimental, Embargos SDI, contrarrazoes); **5 dias uteis** (Embargos de Declaracao — art. 897-A CLT); contagem em dias uteis (art. 775 CLT). **Excecao:** RE e ARE ao STF — **15 dias uteis** (seguem o CPC).
